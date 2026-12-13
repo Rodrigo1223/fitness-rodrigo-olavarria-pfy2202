@@ -1,0 +1,7 @@
+Spec: cypress/e2e/fitness.cy.js
+Resultado: 4 passing (0 failing)
+Flujos cubiertos:
+1. Carga inicial y listado con titulo, duracion y categoria
+2. Filtrado de entrenamientos por categoria
+3. Registro de un nuevo plan y visualizacion en el listado
+4. Navegacion al detalle con ejercicios, repeticiones y calorias

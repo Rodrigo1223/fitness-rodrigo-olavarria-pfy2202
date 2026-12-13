@@ -1,0 +1,7 @@
+Pruebas unitarias e integracion (Jest + RTL + MSW): 2 suites / 12 pruebas aprobadas
+Cobertura global:
+- Statements: 100%
+- Branches: 95.23%
+- Functions: 100%
+- Lines: 100%
+Umbral configurado en jest.config.cjs: 90% en las 4 metricas
